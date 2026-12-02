@@ -1,7 +1,7 @@
 /* =========================================================
    HAMI SUPABASE v2 REALTIME CLOUD CLIENT
    ========================================================= */
-const SUPABASE_URL = "https://supabase.co";
+const SUPABASE_URL = "https://eeijdrsshdaolulzgyss.supabase.co";
 const SUPABASE_KEY = "sb_publishable_DWv8dNWz-HcLImZowrHWUA_IJLO3cBA";
 const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
